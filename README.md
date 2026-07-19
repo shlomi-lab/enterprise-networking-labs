@@ -59,13 +59,6 @@ docs/
 
 ✔ End-to-end connectivity verification
 
----
-
-## 🖼 Network Topology
-
-(נכניס כאן את התמונה ששלחת)
-
----
 
 ## 📚 Lessons Learned
 
