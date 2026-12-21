@@ -1,11 +1,11 @@
-# 🌐 Enterprise Networking Labs
+# Enterprise Networking Labs
 
 ![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?logo=cisco&logoColor=white)
 ![IPv6](https://img.shields.io/badge/IPv6-Enabled-blue)
 ![EIGRP](https://img.shields.io/badge/Routing-EIGRP-orange)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
-> Cisco Packet Tracer enterprise networking labs documenting routing, switching, IPv4, IPv6, and enterprise network technologies.
+Cisco Packet Tracer enterprise networking labs documenting routing, switching, IPv4, IPv6, and enterprise network technologies.
 
 ---
 
